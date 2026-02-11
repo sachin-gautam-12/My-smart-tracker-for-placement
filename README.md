@@ -56,7 +56,9 @@ My-smart-tracker-for-placement/
 ```
 
 ---
+
 🔷 PROJECT WORKING STRUCTURE (DIAGRAM)
+
 ┌──────────────┐
 │   User UI    │
 │ (HTML Form)  │
@@ -86,8 +88,9 @@ My-smart-tracker-for-placement/
 │ Render UI          │
 │ - Table Update     │
 │ - Summary Update   │
-
 └────────────────────┘
+
+
 2️⃣ Event Handling (JavaScript)
 
 Form Submit
