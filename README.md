@@ -56,6 +56,46 @@ My-smart-tracker-for-placement/
 ```
 
 ---
+🔷 PROJECT WORKING STRUCTURE (DIAGRAM)
+┌──────────────┐
+│   User UI    │
+│ (HTML Form)  │
+└──────┬───────┘
+       │  (Submit Application)
+       ▼
+┌────────────────────┐
+│ JavaScript Logic   │
+│  - Validation      │
+│  - Create Object   │
+└──────┬─────────────┘
+       │
+       ▼
+┌────────────────────┐
+│ Applications Array │
+│  (In-Memory State) │
+└──────┬─────────────┘
+       │
+       ▼
+┌────────────────────┐
+│  localStorage      │
+│ (Persistent Data)  │
+└──────┬─────────────┘
+       │
+       ▼
+┌────────────────────┐
+│ Render UI          │
+│ - Table Update     │
+│ - Summary Update   │
+
+└────────────────────┘
+2️⃣ Event Handling (JavaScript)
+
+Form Submit
+ ↓
+submit event
+ ↓
+e.preventDefault()
+
 
 ## 🧱 HTML Overview
 
@@ -102,6 +142,33 @@ My-smart-tracker-for-placement/
 ---
 
 ## ▶️ How to Run the Project
+        ┌───────────┐
+        │   HTML    │
+        │ (UI/Form) │
+        └─────┬─────┘
+              │
+              ▼
+        ┌───────────┐
+        │ JavaScript│
+        │  Logic    │
+        └─────┬─────┘
+              │
+     ┌────────▼────────┐
+     │ applications[]  │
+     │ (Array State)   │
+     └────────┬────────┘
+              │
+      ┌───────▼────────┐
+      │ localStorage   │
+      │ (Persistence)  │
+      └───────┬────────┘
+              │
+        ┌─────▼─────┐
+        │ Render UI │
+        │ Table +   │
+        │ Summary   │
+        └───────────┘
+
 
 1. Clone the repository:
 
